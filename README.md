@@ -2,7 +2,7 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--9210--6023-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-9210-6023)
 [![Website](https://img.shields.io/badge/Website-djuraboyev92.github.io-1d3569?logo=githubpages&logoColor=white)](https://djuraboyev92.github.io)
-[![Publications](https://img.shields.io/badge/Publications-42-2b7f73)](https://djuraboyev92.github.io/#n)
+[![Publications](https://img.shields.io/badge/Publications-43-2b7f73)](https://djuraboyev92.github.io/#n)
 
 **[English](#english) · [O‘zbekcha](#ozbekcha)**
 
