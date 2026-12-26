@@ -2,7 +2,7 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--9210--6023-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-9210-6023)
 [![Website](https://img.shields.io/badge/Website-djuraboyev92.github.io-1d3569?logo=githubpages&logoColor=white)](https://djuraboyev92.github.io)
-[![Publications](https://img.shields.io/badge/Publications-41-2b7f73)](https://djuraboyev92.github.io/#n)
+[![Publications](https://img.shields.io/badge/Publications-42-2b7f73)](https://djuraboyev92.github.io/#n)
 
 **[English](#english) · [O‘zbekcha](#ozbekcha)**
 
@@ -18,10 +18,10 @@ PhD in Pedagogical Sciences and Associate Professor at the Department of Compute
 | Control group | 65.5% | 72.5% |
 
 - **Monograph:** 2025, 132 pages, ISBN 978-9910-11-612-2
-- **Books:** *Computer Graphics* (textbook, 2024), *Elementary Mathematics* (study guide, 2024)
+- **Books:** *Computer Graphics* (textbook, 2026), *Innovative Methods and Technological Foundations of Teaching Front-end Programming* (monograph, co-authored, 2026), *Elementary Mathematics* (study guide, co-authored, 2023)
 - **Registered software:** 4 certificates, including the *Amaliyot OTM* platform (BGU 1581, 2024)
 - **International project:** AIPrac 2025.1/09 at the Grone academy (Bremen, Germany) used proposals from this research
-- **Current project:** *Amaliyot OTM*, a web platform for student internships: attendance, daily reports, two-step approval, activity index. In design.
+- **Current project:** *Amaliyot OTM*, a web platform for student internships: attendance, daily reports, two-step approval, activity index. A [viewing copy](https://djuraboyev92.github.io/amaliyot/) is online; it has not been tried with a real group yet.
 
 ## O‘zbekcha
 
@@ -36,9 +36,9 @@ Pedagogika fanlari bo‘yicha falsafa doktori (PhD), [Andijon davlat universitet
 
 - **Monografiya:** 2025-yil, 132 bet, ISBN 978-9910-11-612-2
 - **Dastur va bazalar:** 4 ta guvohnoma, jumladan «Amaliyot OTM» platformasi (BGU 1581, 2024)
-- **Kitoblar:** «Kompyuter grafikasi» (darslik, 2024), «Elementar matematika» (o‘quv qo‘llanma, 2024)
+- **Kitoblar:** «Kompyuter grafikasi» (darslik, 2026), «Front-end dasturlashni o‘qitishning innovatsion metodikasi va texnologik asoslari» (monografiya, hammualliflikda, 2026), «Elementar matematika» (o‘quv qo‘llanma, hammualliflikda, 2023)
 - **Xalqaro loyiha:** tadqiqot takliflaridan Grone akademiyasining (Bremen, Germaniya) AIPrac 2025.1/09 loyihasida foydalanilgan
-- **Hozirgi loyiha:** *Amaliyot OTM*, talabalar amaliyotini boshqarish platformasi: davomat, kunlik hisobot, ikki bosqichli tasdiq, faollik indeksi. Loyihalash bosqichida.
+- **Hozirgi loyiha:** *Amaliyot OTM*, talabalar amaliyotini boshqarish platformasi: davomat, kunlik hisobot, ikki bosqichli tasdiq, faollik indeksi. [Ko‘rish nusxasi](https://djuraboyev92.github.io/amaliyot/) ochiq, haqiqiy guruh bilan hali sinalmagan.
 
 ## Selected publications / Tanlangan nashrlar
 
